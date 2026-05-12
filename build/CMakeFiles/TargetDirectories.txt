@@ -1,0 +1,4 @@
+/Users/busarovagalina/ENGINEERING_CALCULATOR/build/CMakeFiles/engineering_calculator.dir
+/Users/busarovagalina/ENGINEERING_CALCULATOR/build/CMakeFiles/run_tests.dir
+/Users/busarovagalina/ENGINEERING_CALCULATOR/build/CMakeFiles/edit_cache.dir
+/Users/busarovagalina/ENGINEERING_CALCULATOR/build/CMakeFiles/rebuild_cache.dir

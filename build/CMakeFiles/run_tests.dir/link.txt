@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/run_tests.dir/tests/test_calculator.cpp.o CMakeFiles/run_tests.dir/src/token.cpp.o CMakeFiles/run_tests.dir/src/lexer.cpp.o CMakeFiles/run_tests.dir/src/parser.cpp.o CMakeFiles/run_tests.dir/src/calculator.cpp.o CMakeFiles/run_tests.dir/src/calculator_exception.cpp.o -o run_tests
